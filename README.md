@@ -112,13 +112,23 @@ python fintrack.py csv_export
 ---
 
 ## Contributing 
-Contributions are welcome! Feel free to:
+Contributions are welcome! Feel free to: 
 - submit issues, features requests or bug reports
 - Create pull requests for enhancements 
 - Suggest enhancements for the CLI/GUI experience
 
 ---
 
+## Project URL
+https://roadmap.sh/projects/expense-tracker
+
+---
+
+## OpenAI
+Portions of the code were assisted and designed with the help of ChatGPT, providing guidance on Tkinter dialogs, subprocess integration and UI layout.
+The web development of the main code was done using ChatGPT.
+
+---
 ## License
 
 This project is open-source and free to use under the MIT License
