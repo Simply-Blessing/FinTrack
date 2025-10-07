@@ -1,0 +1,109 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>FinTrack</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1>FinTrack</h1>
+      <p class="sub">simple expense tracker</p>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button class="tab active" data-tab="add">➕ Add</button>
+      <button class="tab" data-tab="update">✏️ Update</button>
+      <button class="tab" data-tab="delete">🗑️ Delete</button>
+      <button class="tab" data-tab="list">📋 List</button>
+      <button class="tab" data-tab="summary">📈 Summary</button>
+      <button class="tab" data-tab="filter">🔎 Filter</button>
+      <button class="tab" data-tab="budget">💰 Budget</button>
+      <button class="tab" data-tab="export">⬇️ Export</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card panel" id="panel-add">
+      <h2>Add Expense</h2>
+      <input id="add-desc" placeholder="Description">
+      <input id="add-amount" placeholder="Amount" type="number" step="0.01">
+      <select id="add-currency">
+        <option>DKK</option><option>USD</option><option>EUR</option><option>GBP</option><option>JPY</option>
+      </select>
+      <button id="addBtn" class="primary">Add Expense</button>
+    </section>
+
+    <section class="card panel hidden" id="panel-update">
+      <h2>Update Expense</h2>
+      <input id="upd-id" placeholder="Expense ID (number)" type="number">
+      <input id="upd-desc" placeholder="New Description">
+      <input id="upd-amount" placeholder="New Amount" type="number" step="0.01">
+      <select id="upd-currency">
+        <option></option><option>DKK</option><option>USD</option><option>EUR</option><option>GBP</option><option>JPY</option>
+      </select>
+      <button id="updBtn" class="primary">Update</button>
+    </section>
+
+    <section class="card panel hidden" id="panel-delete">
+      <h2>Delete Expense</h2>
+      <input id="del-id" placeholder="Expense ID (number)" type="number">
+      <button id="delBtn" class="danger">Delete</button>
+    </section>
+
+    <section class="card panel hidden" id="panel-list">
+      <h2>All Expenses</h2>
+      <div id="expensesList">Loading...</div>
+      <button id="refreshList" class="muted">Refresh</button>
+    </section>
+
+    <section class="card panel hidden" id="panel-summary">
+      <h2>Summary</h2>
+      <input id="sum-month" placeholder="Month (1-12)" type="number">
+      <input id="sum-year" placeholder="Year (optional)" type="number">
+      <button id="sumBtn" class="primary">Get Summary</button>
+      <pre id="summaryResult"></pre>
+    </section>
+
+    <section class="card panel hidden" id="panel-filter">
+      <h2>Filter Expenses</h2>
+      <input id="f-desc" placeholder="Description (optional)">
+      <input id="f-month" placeholder="Month (1-12)" type="number">
+      <input id="f-year" placeholder="Year" type="number">
+      <input id="f-amount" placeholder="Amount" type="number" step="0.01">
+      <button id="fBtn" class="primary">Filter</button>
+      <div id="filterResult"></div>
+    </section>
+
+    <section class="card panel hidden" id="panel-budget">
+      <h2>Set Budget</h2>
+      <input id="b-month" placeholder="Month (1-12)" type="number">
+      <input id="b-amount" placeholder="Budget Amount" type="number" step="0.01">
+      <select id="b-currency">
+        <option>DKK</option><option>USD</option><option>EUR</option><option>GBP</option><option>JPY</option>
+      </select>
+      <button id="bBtn" class="primary">Set Budget</button>
+    </section>
+
+    <section class="card panel hidden" id="panel-export">
+      <h2>Export CSV</h2>
+      <p>Export expenses and budgets to CSV (if pandas is installed).</p>
+      <button id="expBtn" class="muted">Export</button>
+      <pre id="exportResult"></pre>
+    </section>
+
+    <div id="toast" class="toast hidden">
+      <div class="coin">💰</div>
+      <div class="msg">Added!</div>
+    </div>
+
+    <div id="resultArea" class="result card hidden"></div>
+  </main>
+
+  <footer class="footer">
+    <small>FinTrack • demo • cute mode • B.E</small>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

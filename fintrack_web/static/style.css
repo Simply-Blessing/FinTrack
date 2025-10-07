@@ -1,0 +1,93 @@
+/* style.css - FinTrack v2 */
+:root{
+  --bg1: #f5f7fb;
+  --card: #ffffff;
+  --accent: #81C784;
+  --muted: #6b7280;
+  --primary: #64B5F6;
+  --danger: #E57373;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:Inter,system-ui,Arial;
+  background: linear-gradient(135deg,#dff7ec,#e8f3ff);
+  color:#111827;
+}
+
+/* top bar */
+.topbar{
+  position:fixed; left:0; right:0; top:0;
+  display:flex; align-items:center; justify-content:space-between;
+  padding:12px 24px; background:rgba(255,255,255,0.9);
+  backdrop-filter: blur(6px);
+  box-shadow:0 6px 30px rgba(16,24,40,0.06);
+  z-index:50;
+}
+.brand h1{margin:0;font-size:20px}
+.brand .sub{margin:0;font-size:12px;color:var(--muted)}
+.tabs{display:flex;gap:8px}
+.tab{
+  border:none;background:transparent;padding:8px 12px;border-radius:12px;cursor:pointer;font-weight:600;
+  transition:all .25s ease;font-size:14px;
+}
+.tab.active{
+  background:linear-gradient(135deg,#bde6ff,#d9ffd9);
+  box-shadow:0 6px 18px rgba(100,181,246,0.18);
+  transform:translateY(-2px);
+}
+
+/* main container */
+.container{
+  max-width:1000px;margin:110px auto 40px;padding:0 20px;
+  display:grid; grid-template-columns: 1fr 1fr; gap:18px;
+}
+
+/* card & panels */
+.card{
+  background:var(--card);
+  border-radius:16px;
+  padding:18px;
+  box-shadow:0 8px 30px rgba(16,24,40,0.06);
+}
+.panel input, .panel select{
+  width:100%; padding:10px; margin:8px 0; border-radius:10px; border:1px solid #eef4fb;
+}
+.panel button{padding:10px 14px;border-radius:10px;border:none;cursor:pointer;font-weight:600}
+.primary{background:var(--accent);color:white;box-shadow:0 8px 20px rgba(129,199,132,0.18)}
+.muted{background:#f0f5fa;color:#203040}
+.danger{background:var(--danger);color:white}
+
+/* single-column wide panels for list/result */
+#expensesList{max-height:420px;overflow:auto}
+.exp-row{display:flex;justify-content:space-between;padding:8px 4px;border-bottom:1px dashed #eef2f7}
+.exp-left{display:flex;gap:12px;align-items:center}
+.exp-desc{font-weight:600}
+.exp-amt{font-size:14px;color:var(--muted)}
+
+/* full-width result area */
+.result{grid-column: 1 / -1; white-space:pre-wrap;}
+
+/* toast */
+.toast{
+  position:fixed; left:50%; transform:translateX(-50%); bottom:36px;
+  background:linear-gradient(180deg,#ffffff, #f7fff7);
+  padding:12px 18px;border-radius:999px;display:flex;gap:8px;align-items:center;box-shadow:0 10px 30px rgba(0,0,0,0.08);
+  transition:transform .35s ease, opacity .35s ease;
+}
+.toast.hidden{opacity:0;transform:translateX(-50%) translateY(20px);pointer-events:none}
+.coin{font-size:28px;animation:pop .8s ease}
+@keyframes pop{
+  0%{transform:translateY(10px) scale(.6) rotate(0deg);opacity:0}
+  50%{transform:translateY(-6px) scale(1.15) rotate(180deg);opacity:1}
+  100%{transform:translateY(0px) scale(1) rotate(360deg);opacity:1}
+}
+
+/* responsive */
+@media (max-width:800px){
+  .container{grid-template-columns: 1fr; margin-top:120px;padding:10px}
+  .tabs{overflow:auto}
+}
+.hidden{display:none}
+.footer{text-align:center;padding:18px;color:var(--muted)}

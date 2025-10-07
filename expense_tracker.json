@@ -1,0 +1,79 @@
+[
+    {
+        "id": 1,
+        "date": "2025-10-06",
+        "description": "Dinner",
+        "amount": 30.0,
+        "currency": "DKK"
+    },
+    {
+        "id": 3,
+        "date": "2025-10-06",
+        "description": "Dinner with the girls",
+        "amount": 200.0,
+        "currency": "DKK"
+    },
+    {
+        "id": 4,
+        "date": "2025-10-06",
+        "description": "Brunch",
+        "amount": 85.0,
+        "currency": "DKK"
+    },
+    {
+        "id": 6,
+        "date": "2025-10-06",
+        "description": "gala outfit shopping",
+        "amount": 1200.0,
+        "currency": "DKK"
+    },
+    {
+        "id": 7,
+        "date": "2025-10-06",
+        "description": "Groceries",
+        "amount": 1500.0,
+        "currency": "DKK"
+    },
+    {
+        "id": 8,
+        "date": "2025-10-06",
+        "description": "flight to Malta",
+        "amount": 1200.0,
+        "currency": "DKK"
+    },
+    {
+        "id": 9,
+        "date": "2025-10-06",
+        "description": "Lunch at the center",
+        "amount": 300.0,
+        "currency": "DKK"
+    },
+    {
+        "id": 10,
+        "date": "2025-10-06",
+        "description": "Fotex Pastries",
+        "amount": 60.0,
+        "currency": "DKK"
+    },
+    {
+        "id": 11,
+        "date": "2025-10-06",
+        "description": "Face care",
+        "amount": 300.0,
+        "currency": "DKK"
+    },
+    {
+        "id": 12,
+        "date": "2025-10-06",
+        "description": "Hair extensions",
+        "amount": 500.0,
+        "currency": "DKK"
+    },
+    {
+        "id": 13,
+        "date": "2025-10-06",
+        "description": "Hair stylist",
+        "amount": 350.0,
+        "currency": "DKK"
+    }
+]

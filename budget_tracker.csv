@@ -1,0 +1,5 @@
+Month,Budget
+May,10.0
+10,"{'amount': 10000.0, 'currency': 'DKK'}"
+11,"{'amount': 2000.0, 'currency': 'DKK'}"
+5,"{'amount': 10.0, 'currency': 'DKK'}"
