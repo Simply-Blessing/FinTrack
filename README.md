@@ -46,7 +46,7 @@ FinTrack CLI is the command-line version of the FinTrack expense tracker. It is 
 1. **Clone or download the repository**
 
 ```bash
-git clone https://github.com/simply-blessing/fintrack.git
+git clone https://github.com/Simply-Blessing/fintrack.git
 cd fintrack
 
 ```
@@ -93,7 +93,7 @@ python fintrack.py filter --description "coffee" --month 10
 ```bash
 python fintrack.py budget --budget 500 --month 10 --currency USD
 ```
-** Summary of expenses**
+**Summary of expenses**
 ```bash
 python fintrack.py summary --month 10 --year 2025
 ```
