@@ -2,12 +2,12 @@
 ![alt text](image.png)
 
 ## Mini Description
-FinTrack Web is a modern, cute, and user-friendly web interface for managing personal expenses and budgets. Built with a soft pastel theme and intuitive UI, it helps users track, filter, and summarize expenses in multiple currencies.
+FinTrack Web is a modern, cute, and user-friendly web interface for managing personal expenses and budgets. Built with a soft pastel theme and intuitive UI, it helps users track, filter, and summarise expenses in multiple currencies.
 
 ---
 
 ## What is FinTrack Web?
-FinTrack Web is the web version of the FinTrack expense tracker. It allows users to add, update, delete, list, filter, and summarize expenses directly from a browser. Designed with simplicity and cuteness in mind, it makes financial tracking fun and visually appealing.
+FinTrack Web is the web version of the FinTrack expense tracker. It allows users to add, update, delete, list, filter, and summarise expenses directly from a browser. Designed with simplicity and cuteness in mind, it makes financial tracking fun and visually appealing.
 
 ---
 
@@ -34,7 +34,7 @@ FinTrack Web is the web version of the FinTrack expense tracker. It allows users
 ## Installation
 1. **Clone or download the repository**  
 ```bash
-git clone https://github.com/simply-blessing/fintrack/fintrack_web.git
+git clone https://github.com/Simply-Blessing/fintrack/fintrack_web
 cd fintrack_web
 ```
 
@@ -59,7 +59,7 @@ python app.py
 2. **Open the app in your browser** 
 Go to http://127.0.0.1:5000/
 3. **Navigate using the tabs**
-Add, Update,Delete,List,Filter,Summary,Budget,Export
+Add, Update, Delete, List, Filter, Summary, Budget, Export
 Fill in the forms and view results instantly
 
 ---
@@ -67,13 +67,13 @@ Fill in the forms and view results instantly
 ## Notes 
 - The app uses JSON files for storing data; ensure the folder is writable 
 - CSV export requires pandas (pip install pandas) to generate files 
-- UI is designed to be cute and intuitive with soft paster colors and a coin animation upon adding expenses 
+- UI is designed to be cute and intuitive with soft pastel colours and a coin animation upon adding expenses 
 
 ---
 
 ## Contributing 
 Contributions are welcome! Feel free to:
-- submit issues, features requests or bug reports
+- submit issues, feature requests or bug reports
 - Create pull requests for enhancements 
 - Suggest UI/UX improvements 
 
